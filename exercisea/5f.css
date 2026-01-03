@@ -1,0 +1,25 @@
+p {
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.first {
+    font-size: 30px;
+    margin-bottom: 6px;
+}
+.firstAndHalf {
+    font-size: 17px;
+    color: #606060;
+}
+.second {
+    color: green;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+.third {
+    color: #606060;
+    font-size: 15px;
+}
+.thirdAndHalf {
+    color: rgb(201, 8, 8);
+}

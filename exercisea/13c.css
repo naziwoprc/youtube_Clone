@@ -1,0 +1,65 @@
+.container{
+    font-family: arial;
+    margin-top: 0;
+    margin-bottom: 0;
+    border-style: none;
+    border-radius: 3px;
+    box-shadow: -1px 0px 17px -6px rgba(0,0,0,0.75);
+    padding-left: 17px;
+    padding-top: 13px;
+    width: 320px;
+}
+
+.inbox-label{
+    color: rgb(141, 141, 141);
+    font-size: 14px;
+}
+
+img{
+    width: 40px;
+    height: 40px;
+    border-radius: 25px;
+    object-fit: cover;
+}
+
+.email{
+    display: flex;
+    margin-top: 15px;
+    padding-bottom: 25px;
+}
+
+.sender-picture-container{
+    display: flex;
+    align-items: center;
+}
+
+.email-header{
+    display: flex;
+    justify-content: space-between;
+}
+.email-content{
+    padding-left: 10px;
+
+}
+
+.sender-name{
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.send-time {
+    font-size: 12px;
+    color: rgb(141, 141, 141);
+    padding-bottom: 3px;
+}
+
+.subject{
+    font-weight: bolder;
+    font-size: 14px;
+    padding-bottom: 3px;
+}
+
+.message{
+    color: rgb(133, 133, 133);
+    font-size: 12px;
+}

@@ -1,0 +1,24 @@
+.pic {
+    position: relative;
+    display: inline-block;
+}
+
+img {
+    height: 500px;
+}
+
+.offer {
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 15px;
+    right: 0px;
+    font-family: arial;
+    font-size: 15px;
+    font-weight: 500;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 1px;
+    padding-bottom: 4px;
+    border-radius: 2px;
+}

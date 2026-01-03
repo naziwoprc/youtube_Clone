@@ -1,0 +1,44 @@
+p {
+  font-family: Arial;
+  font-size: 32px;
+  margin-bottom: 20px;
+  margin-top: 0;
+
+}
+.location,
+.destination {
+  width: 300px;
+  display: block;
+  margin-bottom: 6px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 9px;
+  font-size: 12px;
+  border-radius: 3px;
+  border-style: none;
+  background-color: rgba(128, 128, 128, 0.144);
+
+}
+.request {
+  margin-top: 20px;
+  background-color: black;
+  color: white;
+  border-style: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-size: 12px;
+  padding-left: 15px;
+  padding-right: 15px;
+  cursor: pointer;
+}
+.later {
+  border-style: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-size: 12px;
+  padding-left: 19px;
+  padding-right: 19px;
+  background-color: rgba(128, 128, 128, 0.288);
+  cursor: pointer;
+  margin-left: 8px;
+}

@@ -1,0 +1,41 @@
+p {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.new {
+    font-size: 10px;
+    color: red;
+    margin-bottom: 5px;
+}
+.product-name {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.pro {
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.sale {
+    font-size: 13px;
+    color: rgb(22, 21, 21);
+    margin-bottom: 10px;
+}
+.buy {
+    background-color: rgb(0, 102, 255);
+    color: white;
+    border-style: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 13px;
+    font-family: Arial;
+    font-weight: bold;
+    cursor: pointer;
+    
+    
+}

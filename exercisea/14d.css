@@ -1,0 +1,26 @@
+.overlay{
+    display: flex;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    align-items: center;
+    justify-content: center;
+
+}
+
+.modal{
+    border-radius: 10px;
+    background-color: white;
+    width: 300px;
+    height: 150px;
+    padding-left: 10px;
+    font-family: arial;
+}
+
+.name{
+    font-size: 24px;
+    font-weight: bold;
+}

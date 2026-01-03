@@ -1,0 +1,38 @@
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 50px;
+    background-color: rgb(147, 94, 197);
+    align-items: center;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.Left-section {
+    font-family: Arial;
+    font-size: 16px;
+    color: white;
+    font-weight: bold;
+}
+
+.text-box{
+    width: 500px;
+    border: none;
+    height: 24px;
+    border-radius: 12px;
+    padding-left: 20px;
+}
+
+button{
+    background-color: rgb(147, 94, 197);
+    color: white;
+    border-style: solid;
+    border-color: white;
+    border-width: 1px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 15px;
+}

@@ -1,0 +1,25 @@
+.all{
+    display: flex;
+    height: 50px;
+}
+
+.div1{
+    background-color: lightpink;
+    width: 100px;
+}
+
+.div2{
+    background-color: lightblue;
+    width: 200px;
+}
+
+.row2flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.row2{
+    background-color: black;
+    color: white;
+}

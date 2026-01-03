@@ -1,0 +1,15 @@
+.service {
+  border-color: rgba(0, 0, 0, 0.349);
+  border-style: solid;
+  border-width: 1px;
+  display: inline-block;
+  width: 220px;
+  height: 90px;
+} 
+p {
+  font-family: Arial;
+  padding-left: 10px;
+}
+.button1 {
+  margin-left: 10px;
+}

@@ -1,0 +1,41 @@
+.First,
+      .Last {
+        padding-top: 9px;
+        padding-bottom: 9px;
+        width: 120px;
+        border-radius: 5px;
+        border-width: 1px;
+        border-style: solid;
+        border-color: rgba(128, 128, 128, 0.514);
+        padding-left: 10px;
+        font-size: 14px;
+        margin-top: 5px;
+        
+      }
+      .Email {
+        display: block;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        border-radius: 5px;
+        border-color: rgba(128, 128, 128, 0.514);
+        border-style: solid;
+        border-width: 1px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        padding-left: 10px;
+        width: 257px;
+        font-size: 14px;
+      }
+      button {
+        background-color: rgb(0, 110, 255);
+        color: white;
+        font-weight: bold;
+        border-style: none;
+        width: 271px;
+        font-size: 17px;
+        border-radius: 5px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        cursor: pointer;
+
+      }
